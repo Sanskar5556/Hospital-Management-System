@@ -120,4 +120,33 @@ public class DoctorDAO {
         }
     }
 
+    public List<Doctor> getDoctorsBySpecialization(String specialization){
+        String query = "Select * from doctors where specialization = ?";
+
+        try(
+            Connection connect = DBConnection.getConnection();
+            PreparedStatement pstmnt = connect.prepareStatement(query);
+            ResultSet rs = pstmnt.executeQuery();
+        ){
+            pstmnt.setString(1,specialization);
+            List<Doctor> doctors = new ArrayList<>();
+            while(rs.next()){
+                Doctor doctor = new Doctor();
+                doctor.setDoctorId(rs.getInt("doctor_id"));
+                doctor.setName(rs.getString("name"));
+                doctor.setSpecialization(rs.getString("specialization"));
+                doctor.setPhone(rs.getString("phone"));
+                doctor.setEmail(rs.getString("email"));
+                doctor.setConsultationFee(rs.getDouble("consultation_fee"));
+                doctor.setAvailability(rs.getString("availability"));
+                doctors.add(doctor);
+            }
+            return doctors;
+        } catch (SQLException e) {
+            e.printStackTrace();
+            return new ArrayList<>();
+        }
+
+    }
+
 }
