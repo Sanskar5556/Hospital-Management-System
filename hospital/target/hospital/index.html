@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarePoint | Hospital Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="CarePoint dashboard">
+        <span class="brand-mark">✚</span><span>CarePoint<small>HOSPITAL SYSTEM</small></span>
+      </a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="navigation" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span>▦</span>Dashboard</button>
+        <button class="nav-item" data-page="patients"><span>♙</span>Patients</button>
+        <button class="nav-item" data-page="doctors"><span>⚕</span>Doctors</button>
+        <button class="nav-item" data-page="appointments"><span>▣</span>Appointments</button>
+        <button class="nav-item" data-page="bills"><span>▤</span>Billing</button>
+      </nav>
+      <div class="sidebar-footer"><span class="status-dot"></span> Clinic workspace <small>Connected to hospital database</small></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div><div class="eyebrow">CAREPOINT / <span id="crumb">OVERVIEW</span></div><h1 id="page-title">Dashboard</h1></div>
+        <div class="topbar-right"><span id="today"></span><div class="avatar">CP</div></div>
+      </header>
+      <section id="content" class="content" aria-live="polite"></section>
+    </main>
+  </div>
+  <div id="dialog-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

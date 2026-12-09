@@ -1,0 +1,4 @@
+com\hospital\PatientServiceTest.class
+com\hospital\AppointmentServiceTest.class
+com\hospital\DoctorServiceTest.class
+com\hospital\BillServiceTest.class

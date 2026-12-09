@@ -64,4 +64,26 @@ public class AppointmentService {
         if (appointmentId <= 0) return false;
         return appointmentDAO.cancelAppointment(appointmentId);
     }
+
+    public boolean updateAppointmentStatus(int id, String status) {
+
+        if (id <= 0 || status == null) {
+            return false;
+        }
+
+        status = status.trim().toUpperCase();
+
+        if (!List.of("COMPLETED", "CANCELLED").contains(status)) {
+            return false;
+        }
+
+        Appointment appointment = appointmentDAO.getAppointmentById(id);
+
+        if (appointment == null ||
+            !"SCHEDULED".equalsIgnoreCase(appointment.getStatus())) {
+            return false;
+        }
+
+        return appointmentDAO.updateAppointmentStatus(id, status);
+    }
 }

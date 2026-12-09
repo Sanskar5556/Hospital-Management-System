@@ -196,4 +196,24 @@ public class AppointmentDAO {
             return false;
         }
     }
+
+    public boolean updateAppointmentStatus(int id, String status) {
+
+        String query = "UPDATE appointments SET status = ? WHERE appointment_id = ? AND status = 'SCHEDULED'";
+
+        try (
+            Connection connect = DBConnection.getConnection();
+            PreparedStatement ps = connect.prepareStatement(query)
+        ) {
+
+            ps.setString(1, status);
+            ps.setInt(2, id);
+
+            return ps.executeUpdate() > 0;
+
+        } catch (SQLException e) {
+            e.printStackTrace();
+            return false;
+        }
+    }
 }

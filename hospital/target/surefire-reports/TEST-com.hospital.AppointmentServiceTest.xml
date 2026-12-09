@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.hospital.AppointmentServiceTest" time="0.072" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Projects\JDBC Project\Hospital-Management-System\hospital\target\test-classes;D:\Projects\JDBC Project\Hospital-Management-System\hospital\target\classes;C:\Users\Sanskar\.m2\repository\com\mysql\mysql-connector-j\9.3.0\mysql-connector-j-9.3.0.jar;C:\Users\Sanskar\.m2\repository\com\google\protobuf\protobuf-java\4.29.0\protobuf-java-4.29.0.jar;C:\Users\Sanskar\.m2\repository\javax\servlet\javax.servlet-api\4.0.1\javax.servlet-api-4.0.1.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.23.0\jackson-databind-2.23.0.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.23\jackson-annotations-2.23.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.23.0\jackson-core-2.23.0.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.23.0\jackson-datatype-jsr310-2.23.0.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter\5.12.2\junit-jupiter-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Sanskar\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\Sanskar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.12.2\junit-jupiter-params-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\Sanskar\AppData\Local\Temp\surefire5145250841321682820\surefirebooter-20261209165527023_3.jar C:\Users\Sanskar\AppData\Local\Temp\surefire5145250841321682820 2026-12-09T16-55-26_803-jvmRun1 surefire-20261209165527023_1tmp surefire_0-20261209165527023_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Projects\JDBC Project\Hospital-Management-System\hospital\target\test-classes;D:\Projects\JDBC Project\Hospital-Management-System\hospital\target\classes;C:\Users\Sanskar\.m2\repository\com\mysql\mysql-connector-j\9.3.0\mysql-connector-j-9.3.0.jar;C:\Users\Sanskar\.m2\repository\com\google\protobuf\protobuf-java\4.29.0\protobuf-java-4.29.0.jar;C:\Users\Sanskar\.m2\repository\javax\servlet\javax.servlet-api\4.0.1\javax.servlet-api-4.0.1.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.23.0\jackson-databind-2.23.0.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.23\jackson-annotations-2.23.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.23.0\jackson-core-2.23.0.jar;C:\Users\Sanskar\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.23.0\jackson-datatype-jsr310-2.23.0.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter\5.12.2\junit-jupiter-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Sanskar\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\Sanskar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.12.2\junit-jupiter-params-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\Sanskar\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Sanskar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Projects\JDBC Project\Hospital-Management-System\hospital"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Sanskar\AppData\Local\Temp\surefire5145250841321682820\surefirebooter-20261209165527023_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="Sanskar"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Sanskar\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Sanskar\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="D:\Projects\JDBC Project\Hospital-Management-System\hospital"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Java\jdk-17\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;D:\java\Java\jdk-24\bin;D:\Git\Git\cmd;D:\Git\Git\mingw64\bin;D:\Git\Git\usr\bin;D:\;C:\Program Files\MongoDB\Server\8.2\bin;C:\Program Files\apache-maven-3.9.16\bin;C:\Program Files\Java\jdk-17\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Sanskar\AppData\Local\Programs\Python\Launcher\;C:\Users\Sanskar\AppData\Local\Microsoft\WindowsApps;C:\Users\Sanskar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Sanskar\AppData\Roaming\npm;D:\cursor\resources\app\bin;D:\antigravity\Antigravity\bin;D:\Xampp\php;D:\Xampp\mysql\bin;D:\Windsurf\bin;C:\Program Files\mongosh\;C:\Program Files\apache-maven-3.9.16\bin;;c:\Users\Sanskar\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;c:\Users\Sanskar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\Sanskar\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="testGetAppointmentsByInvalidPatientId" classname="com.hospital.AppointmentServiceTest" time="0.03"/>
+  <testcase name="testGetAppointmentsByInvalidDoctorId" classname="com.hospital.AppointmentServiceTest" time="0.001"/>
+  <testcase name="testBookAppointmentWithNull" classname="com.hospital.AppointmentServiceTest" time="0.002"/>
+  <testcase name="testGetAppointmentWithInvalidId" classname="com.hospital.AppointmentServiceTest" time="0.003"/>
+  <testcase name="testCancelAppointmentWithInvalidId" classname="com.hospital.AppointmentServiceTest" time="0.001"/>
+</testsuite>
